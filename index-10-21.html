@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="jp">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function judge1(){
+        function judge2(){    
+            //テキストボックス（ID名：date）の値をitemに格納
+            var item=document.getElementById("data").value;
+       
+            //itemの内容を表示する
+            alern(item);
+
+            //演習
+            //itemの値が50以上だったら「50以上」、
+            //そうでなかったら、「50未満」と表示する。
+            if(item>=50 ){
+                alert("50以上");
+            }else{
+                alert("50未満")
+
+            }
+        }
+        }
+
+        function judge1(){
+        function judge2(){ 
+             var item=document.getElementById("data").value;
+             //比較は==を使用する
+             if(item=="男" ){
+                alert("男です");
+            }else{          //「さもなければ」にはelseを使う
+                alert("男以外です");
+            }
+
+            if(item!="男"){
+                alert("男以外です");
+            }else{
+                alert("男です");
+            }
+        
+        }
+        }
+ 
+    </script>
+</head>
+<body>
+    年齢：<input type="text" id="data"><br>
+    学生：<input type="type" id="data"><br>
+    <button onclick="judge1()">50より大きいのか確認</button>
+    <button onclick="judge2()">「男」チェック</button>
+    <button onclick="judga3()">公営競技ができるのか確認</button>
+</body>
+</html>
