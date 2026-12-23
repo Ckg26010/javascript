@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function addItem() {
+            alert("press any key");
+            var mesg = "今からリストを付け加えます";
+            //mylistを探して変数liに格納する
+            //毎回、下の右辺の文字を書きたくない！　左辺の文字で代替
+            var li = document.getElementById("myList")
+
+            //タグ　LI  を使った要素を作成し、変数　youso   に格納する
+            var youso =document. createElement('li');
+
+            //変数 youso　の中に文字列mesgの内容を格納する
+            youso.textContent = mesg;
+
+            //変数 li に、変数youso をくっつける
+            li.appendChild(youso);
+
+            //1を変数　a　に入れる
+            //値として1つだけのものをスカラー値という
+            var a = 1;
+
+            //値が1つ以上あるものをベクトル値という
+            //1つ以上の値・文字列をカンマで区切って並べて書く
+            var b = [12, 20];
+            //→　配列（はいれつ）、arrayと言ったりする。
+
+            //配列の要素は、0番目から数える　この数字を添字（そえじ）
+            //要素数は数えたまま
+
+            var c = [30, 40];    //ex 三角形の短辺が30、40とする
+            console.log(c[0]);  //0番目は30
+            console.log(c[1]);  //1番目は40
+            console.log(Math.sqrt(c[0] * c[0] + c[1] * c[1]));
+            alert(Math.sqrt(c[0] * c[0] + c[1] * c[1]));
+            //リストには、文字・数字の並びを[]で囲ったもの
+            //並びには順番があり、数えるときは、0番目から
+            //並びの一番最後は、N-1番目になる
+
+            //ーーーーーーーーーーーーーーーーーーーーーーーーーーー
+            alert("配列の操作")
+            var ar =           [20, 1, 19, 2, 18, 3];
+            alert(ar);       //[20,1,19,2,18,3];
+            var c = ar[1];   //[20,1,19,2,18,3];c:1
+            ar[1] = ar[0];   //[20,20,1,19,2,18,3];c:1
+            ar[0] = c;       //[1,20,19,2,18,3];c:1
+            alert(ar);       //[1,20,19,2,18,3]
+        }
+        function addAisatu(){
+            const aisatu = ["good morning",
+                            "good afternoon",
+                            "good evening"
+            ];
+            for (keyword of aisatu){
+                alert(keyword);
+            }
+        }
+    </script>
+</head>
+
+<body>
+    <ul id="mylist">
+        プログラムによる要素の追加
+    </ul>
+    <button onclick="addItem()">要素の追加</button>
+
+    <!--箇条書き-->
+    <!--箇条書きの際は、UL:Unnumberd List/OL: Orver List-->
+    <!--子要素はLI:List Itemの略-->
+    <ul>
+        <li>植田</li>
+        <li>原田</li>
+        <li>大石</li>
+    </ul>
+    <ol>
+        <li>植田</li>
+        <li>原田</li>
+        <li>大石</li>
+    </ol>
+</body>
+
+</html>
